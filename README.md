@@ -1,9 +1,18 @@
 # CDPCrawler
-A Simple script written in python which is  used to Crawl the Network using CDP(Cisco Discovery Protocol)<br>
-i wrote this script using latest version of netmiko/paramiko library <br>
-in new updates of Netmiko,it uses PyATS/Genie ,Genie is not supported in Windows Platforms and you should just run it in Linux .<br>
 
-to run :<br>
-apt-get update<br>
-apt-get install python3<br>
-python3 -m pip install netmiko<br>
+A Python script that maps a Cisco network. It starts from one switch, reads its CDP neighbors over SSH, and repeats on each neighbor it finds.
+
+## Usage
+
+Runs on Linux or macOS (Genie does not support Windows).
+
+```bash
+pip install "netmiko<4" "textfsm<2" six pyats genie
+python3 CDP_Crawler.py
+```
+
+Enter the first switch's IP address, username and password when asked. The same login is used for every device.
+
+## License
+
+GPL-3.0
