@@ -26,7 +26,7 @@ def GET_CDP_NEIGHBORS(device_ip,username,password):
     count=output["total_entries_displayed"]
     print("\n\n-- List of Connected Devices --")
     device_cdp[device_ip]=[]
-    for i in range(1,count):
+    for i in range(1,count+1):
         neigh_device_id=output["index"][i]["device_id"]
         entry_address=output["index"][i]["entry_addresses"]
         port_id=output["index"][i]["port_id"]
